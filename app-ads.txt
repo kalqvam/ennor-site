@@ -1,2 +1,1 @@
-# Add the AdMob line here once the AdMob account exists, in this form:
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-8072430693177173, DIRECT, f08c47fec0942fa0
